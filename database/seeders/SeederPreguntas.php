@@ -1,4 +1,7 @@
 <?php
+
+namespace Database\Seeders;
+
 use App\Pregunta; // Tiene que usar al modelo para que seed funcione
 use Illuminate\Database\Seeder;
 
